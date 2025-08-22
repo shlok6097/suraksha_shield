@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home_fragment"
+        android:title="Home"
+        android:icon="@drawable/home" />
+    <item
+        android:id="@+id/cyberfragment"
+        android:title="about"
+        android:icon="@drawable/cyber"/>
+    <item
+        android:id="@+id/helpfragment"
+        android:title="Help"
+        android:icon="@drawable/help"/>
+
+    <item
+        android:id="@+id/profilefragment"
+        android:title="Profile"
+        android:icon="@drawable/profile"/>
+</menu>

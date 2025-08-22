@@ -1,0 +1,36 @@
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <path
+        android:fillColor="#800080"
+        android:pathData="M24,2 L6,10 v12c0,12 8,22 18,24 10,-2 18,-12 18,-24V10z" />
+
+    <!-- Home icon inside shield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,32 v-8h8v8h6v-10h3L24,14 11,22h3v10z" />
+
+    <!-- Circuit lines (cyber feel) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M24,38 v6" />
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M16,34 l-4,4" />
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M32,34 l4,4" />
+
+</vector>

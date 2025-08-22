@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bottom_nav"
+    app:startDestination="@id/home_">
+
+
+    <fragment
+        android:id="@+id/home_"
+        android:name="com.example.suraksha_shield.home_"
+        android:label="fragment_home_"
+        tools:layout="@layout/fragment_home_" >
+        <action
+            android:id="@+id/action_home__to_cyber"
+            app:destination="@id/cyber" />
+    </fragment>
+    <fragment
+        android:id="@+id/cyber"
+        android:name="com.example.suraksha_shield.cyber"
+        android:label="fragment_cyber"
+        tools:layout="@layout/fragment_cyber" >
+        <action
+            android:id="@+id/action_cyber_to_help"
+            app:destination="@id/help" />
+    </fragment>
+    <fragment
+        android:id="@+id/help"
+        android:name="com.example.suraksha_shield.help"
+        android:label="fragment_help"
+        tools:layout="@layout/fragment_help" >
+        <action
+            android:id="@+id/action_help_to_profile"
+            app:destination="@id/profile" />
+    </fragment>
+    <fragment
+        android:id="@+id/profile"
+        android:name="com.example.suraksha_shield.profile"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" />
+</navigation>
